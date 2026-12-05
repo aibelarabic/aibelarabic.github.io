@@ -416,38 +416,33 @@
 
       <div class="ai-detector">
 
-        <!-- Upload Area -->
+        <!-- Drag & Drop Area -->
 
-        <div id="dropZone" class="drop-zone">
+<div id="dropZone" class="drop-zone">
 
-          <div class="upload-icon">🖼️</div>
+  <div class="upload-icon">🖼️</div>
 
-          <h3>ارفع الصورة التي تريد فحصها</h3>
+  <h3>Drop your image here</h3>
 
-          <p>
-            اسحب الصورة هنا أو اخترها من جهازك
-          </p>
+  <p>أو اسحب الصورة هنا</p>
 
-          <span>
-            الصيغ المدعومة: JPG - PNG - WEBP
-          </span>
+  <span>JPG, PNG, WEBP</span>
 
-          <button type="button" id="browseButton">
-            اختيار صورة
-          </button>
+  <button type="button" id="browseButton">
+    Browse Image
+  </button>
 
-          <input
-            type="file"
-            id="imageInput"
-            accept="image/jpeg,image/png,image/webp"
-            hidden>
+  <input
+    type="file"
+    id="imageInput"
+    accept="image/*"
+    hidden>
 
-        </div>
+</div>
 
+<!-- Image Preview -->
 
-        <!-- Preview -->
-
-        <div id="imagePreview" class="image-preview"></div>
+<div id="imagePreview" class="image-preview"></div>
 
 
         <!-- Analyze Button -->
